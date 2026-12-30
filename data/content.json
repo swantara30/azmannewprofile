@@ -1,0 +1,40 @@
+{
+  "profile": {
+    "name": "Dr. Azman",
+    "title": "Founder & Lead Advisor, Makers@USM",
+    "photo": "images/dr-azman.jpg",
+    "bio": "Welcome to Makers@USM! Dr. Azman leads innovation, prototyping, and hands-on engineering projects at Universiti Sains Malaysia.",
+    "email": "azman@usm.my"
+  },
+  "team": [
+    {
+      "name": "Team Member 1",
+      "role": "Hardware Lead",
+      "photo": "images/team-1.jpg",
+      "bio": "Focuses on embedded systems, robotics, and 3D printing."
+    },
+    {
+      "name": "Team Member 2",
+      "role": "Software & IoT Developer",
+      "photo": "images/team-2.jpg",
+      "bio": "Builds web dashboards and connected sensor networks."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Smart Campus IoT Monitor",
+      "year": "2026",
+      "image": "images/project-1.jpg",
+      "description": "An open-source environmental monitoring system built by Makers@USM.",
+      "link": ""
+    }
+  ],
+  "awards": [
+    {
+      "title": "Gold Medal — Innovation Showcase",
+      "organization": "Universiti Sains Malaysia",
+      "year": "2025",
+      "description": "Recognized for excellence in student-led maker engineering."
+    }
+  ]
+}
