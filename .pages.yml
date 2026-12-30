@@ -1,0 +1,47 @@
+media:
+  input: images
+  output: images
+
+content:
+  - name: site_content
+    label: Website Content (Makers@USM)
+    type: file
+    path: data/content.json
+    fields:
+      - name: profile
+        label: Meet Dr. Azman
+        type: object
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: title, label: Title / Position, type: string }
+          - { name: photo, label: Profile Photo, type: image }
+          - { name: bio, label: Biography, type: text }
+          - { name: email, label: Email, type: string }
+      - name: team
+        label: My Team
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Member Name, type: string }
+          - { name: role, label: Role, type: string }
+          - { name: photo, label: Photo, type: image }
+          - { name: bio, label: Short Bio, type: text }
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Project Title, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: image, label: Project Image, type: image }
+          - { name: description, label: Description, type: text }
+          - { name: link, label: External Link (Optional), type: string }
+      - name: awards
+        label: Awards
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Award Title, type: string }
+          - { name: organization, label: Organization, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: description, label: Description, type: text }
